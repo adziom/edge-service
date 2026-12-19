@@ -106,4 +106,6 @@ resilience4j:
 logging:
   level:
     io.github.resilience4j: DEBUG
+    org.springframework.security: TRACE
+    org.springframework.cloud.gateway: TRACE
 
