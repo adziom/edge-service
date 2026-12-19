@@ -11,7 +11,7 @@ import java.util.List;
 @RestController
 public class UserController {
 
-    @GetMapping
+    @GetMapping("user")
     public Mono<User> getUser(@AuthenticationPrincipal OidcUser oidcUser) {
         var user = new User(
                 oidcUser.getPreferredUsername(),
